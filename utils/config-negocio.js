@@ -1,12 +1,12 @@
 // utils/config-negocio.js - VERSIÓN MULTI-TENANT CORREGIDA
-// CLIENTE: Ángel Studio by Jenny Rodríguez
+// CLIENTE: Salon mechymaria
 
 console.log('🏢 config-negocio.js cargado');
 
 // ============================================
 // 🔥 CONFIGURACIÓN POR CLIENTE - ¡LO ÚNICO QUE CAMBIA!
 // ============================================
-const NEGOCIO_ID_POR_DEFECTO = '26ed2ca2-014d-4d5a-90e5-a492332c49f6'; // ID de Ángel Studio by Jenny Rodríguez
+const NEGOCIO_ID_POR_DEFECTO = 'c03a5d32-74d2-4f07-b582-c2a01da1ddcb'; // ID de Salon mechymaria
 
 // Hacer accesible globalmente
 window.NEGOCIO_ID_POR_DEFECTO = NEGOCIO_ID_POR_DEFECTO;
@@ -116,7 +116,7 @@ window.cargarConfiguracionNegocio = async function(forceRefresh = false) {
  */
 window.getNombreNegocio = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.nombre || 'Ángel Studio by Jenny Rodríguez';
+    return config?.nombre || 'Salon mechymaria';
 };
 
 /**
@@ -124,7 +124,7 @@ window.getNombreNegocio = async function() {
  */
 window.getTelefonoDuenno = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.telefono || '59708134';
+    return config?.telefono || '54517415';
 };
 
 /**
@@ -132,7 +132,7 @@ window.getTelefonoDuenno = async function() {
  */
 window.getEmailNegocio = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.email || 'rodriguezperezjennifer001018@gmail.com';
+    return config?.email || 'mechymaria31@gmail.com';
 };
 
 /**
@@ -164,7 +164,7 @@ window.getHorarioAtencion = async function() {
  */
 window.getMensajeBienvenida = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.mensaje_bienvenida || '¡Bienvenida a Ángel Studio by Jenny Rodríguez!';
+    return config?.mensaje_bienvenida || '¡Bienvenida a Salon mechymaria!';
 };
 
 /**
@@ -180,7 +180,7 @@ window.getMensajeConfirmacion = async function() {
  */
 window.getNtfyTopic = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.ntfy_topic || 'angelstudiobyjennyrodriguez';
+    return config?.ntfy_topic || 'salonmechimaria';
 };
 
 /**
@@ -205,5 +205,5 @@ setTimeout(async () => {
     await window.cargarConfiguracionNegocio();
 }, 500);
 
-console.log('✅ config-negocio.js listo para Ángel Studio by Jenny Rodríguez');
+console.log('✅ config-negocio.js listo para Salon mechymaria');
 console.log('🏷️  ID configurado:', NEGOCIO_ID_POR_DEFECTO);

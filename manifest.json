@@ -1,20 +1,20 @@
 {
-  "name": "Ángel Studio by Jenny Rodríguez",
-  "short_name": "Ángel",
+  "name": "Salon mechymaria",
+  "short_name": "Salon",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/angelstudiobyjennyrodriguez/",
-  "scope": "/angelstudiobyjennyrodriguez/",
+  "start_url": "/salonmechimaria/",
+  "scope": "/salonmechimaria/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/angelstudiobyjennyrodriguez/icons/icon-192x192.png",
+      "src": "/salonmechimaria/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/angelstudiobyjennyrodriguez/icons/icon-512x512.png",
+      "src": "/salonmechimaria/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
